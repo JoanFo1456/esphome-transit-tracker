@@ -3,103 +3,23 @@
   "data": {
     "trips": [
       {
-        "tripId": "0527312026-11-28",
-        "routeId": "6091122100AV006",
-        "routeName": "AVE",
-        "routeColor": "E3000F",
-        "headsign": "Ourense",
-        "arrivalTime": 1795955580,
-        "departureTime": 1795955580,
-        "isRealtime": false
-      },
-      {
-        "tripId": "0451512026-11-28",
+        "tripId": "0450512026-11-29",
         "routeId": "1700008223AV006",
         "routeName": "AVE",
         "routeColor": "E3000F",
         "headsign": "Vigo Urzaiz",
-        "arrivalTime": 1795960620,
-        "departureTime": 1795960620,
+        "arrivalTime": 1796042520,
+        "departureTime": 1796042520,
         "isRealtime": false
       },
       {
-        "tripId": "0913112026-11-28",
-        "routeId": "3141222100AV008",
-        "routeName": "AVANT",
-        "routeColor": "FF6B00",
-        "headsign": "Ourense",
-        "arrivalTime": 1795964580,
-        "departureTime": 1795964580,
-        "isRealtime": false
-      },
-      {
-        "tripId": "0955012026-11-28",
+        "tripId": "0940012026-11-29",
         "routeId": "2210031412AV008",
         "routeName": "AVANT",
         "routeColor": "FF6B00",
         "headsign": "A Coruña",
-        "arrivalTime": 1795967100,
-        "departureTime": 1795967100,
-        "isRealtime": false
-      },
-      {
-        "tripId": "0434522026-11-28",
-        "routeId": "1700022100AV006",
-        "routeName": "AVE",
-        "routeColor": "E3000F",
-        "headsign": "Ourense",
-        "arrivalTime": 1795972500,
-        "departureTime": 1795972500,
-        "isRealtime": false
-      },
-      {
-        "tripId": "3433412026-11-28",
-        "routeId": "3141222100AV008",
-        "routeName": "AVANT",
-        "routeColor": "FF6B00",
-        "headsign": "Ourense",
-        "arrivalTime": 1795972560,
-        "departureTime": 1795972560,
-        "isRealtime": false
-      },
-      {
-        "tripId": "3434512026-11-28",
-        "routeId": "2210031412AV008",
-        "routeName": "AVANT",
-        "routeColor": "FF6B00",
-        "headsign": "A Coruña",
-        "arrivalTime": 1795972680,
-        "departureTime": 1795972680,
-        "isRealtime": false
-      },
-      {
-        "tripId": "0433422026-11-28",
-        "routeId": "2210017000LC112",
-        "routeName": "AVLO",
-        "routeColor": "6B2D8B",
-        "headsign": "Madrid-Chamartín-Clara Campoamor",
-        "arrivalTime": 1795972740,
-        "departureTime": 1795972740,
-        "isRealtime": false
-      },
-      {
-        "tripId": "3440412026-11-28",
-        "routeId": "3141222100AV008",
-        "routeName": "AVANT",
-        "routeColor": "FF6B00",
-        "headsign": "Ourense",
-        "arrivalTime": 1795985700,
-        "departureTime": 1795985700,
-        "isRealtime": false
-      },
-      {
-        "tripId": "0440422026-11-28",
-        "routeId": "2210017000AV006",
-        "routeName": "AVE",
-        "routeColor": "E3000F",
-        "headsign": "Madrid-Chamartín-Clara Campoamor",
-        "arrivalTime": 1795985880,
-        "departureTime": 1795985880,
+        "arrivalTime": 1796070600,
+        "departureTime": 1796070600,
         "isRealtime": false
       }
     ]
