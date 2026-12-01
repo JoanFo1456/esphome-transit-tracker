@@ -3,23 +3,23 @@
   "data": {
     "trips": [
       {
-        "tripId": "0450512026-11-29",
-        "routeId": "1700008223AV006",
-        "routeName": "AVE",
-        "routeColor": "E3000F",
-        "headsign": "Vigo Urzaiz",
-        "arrivalTime": 1796042520,
-        "departureTime": 1796042520,
-        "isRealtime": false
-      },
-      {
-        "tripId": "0940012026-11-29",
+        "tripId": "0940012026-11-30",
         "routeId": "2210031412AV008",
         "routeName": "AVANT",
         "routeColor": "FF6B00",
         "headsign": "A Coruña",
-        "arrivalTime": 1796070600,
-        "departureTime": 1796070600,
+        "arrivalTime": 1796157000,
+        "departureTime": 1796157000,
+        "isRealtime": false
+      },
+      {
+        "tripId": "0450512026-11-30",
+        "routeId": "1700008223AV006",
+        "routeName": "AVE",
+        "routeColor": "E3000F",
+        "headsign": "Vigo Urzaiz",
+        "arrivalTime": 1796215320,
+        "departureTime": 1796215320,
         "isRealtime": false
       }
     ]
